@@ -50,7 +50,7 @@ const LOGOS = [
 ];
 
 /** One bracket asset, mirrored into each nav corner (Figma 2271:4754-4763). */
-const NAV_LINKS = ["Solutions", "Platform", "Docs", "Pricing", "Resources"];
+const NAV_LINKS = ["Início", "Cardápio", "Reservas", "Ajuda", "Sobre"];
 
 const CORNERS = [
   "top-0 left-0",
@@ -84,7 +84,7 @@ export const Section25Hero = () => (
               height={25}
               className="h-[24.001px] w-[28.052px] ipad:h-[29.56px] ipad:w-[34.55px]" />
             <span className="flex items-center justify-center py-[3.248px] font-monda text-[22.734px] leading-[17.05px] font-medium text-[#f1e6db] ipad:py-1 ipad:text-[28px] ipad:leading-[21px]">
-              aindesk
+              SARI 2 PRO
             </span>
           </a>
 
@@ -97,7 +97,7 @@ export const Section25Hero = () => (
                   className="flex items-center gap-px font-geist text-[15px] leading-[21px] font-medium whitespace-nowrap text-[#a49d9a] transition-colors duration-200 ease-out [@media(hover:hover)]:hover:text-[#f1e6db]"
                 >
                   {link}
-                  {link === "Solutions" && (
+                  {link === "Início" && (
                     <img
                       src={asset("chevron.svg")}
                       alt=""
@@ -116,12 +116,12 @@ export const Section25Hero = () => (
               href="#sign-in"
               className="text-center font-sans text-[15px] leading-[21px] font-medium text-[#eee] transition-opacity duration-200 ease-out [@media(hover:hover)]:hover:opacity-70"
             >
-              Sign in
+              Entrar
             </a>
             <a href="#start"
               className="flex items-center justify-center h-[45px] w-[113.63px] cursor-pointer rounded-[4px] bg-[#ff7038] text-center font-geist text-[15px] leading-[21px] font-medium text-[#121212] transition-colors duration-300 ease-out [@media(hover:hover)]:hover:bg-[#d95a2b]"
             >
-              Get Started
+              Reservar
             </a>
           </div>
 
@@ -176,14 +176,14 @@ export const Section25Hero = () => (
 
               <Reveal>
                 <h1 className="font-switzer text-[34px] leading-[1.1] font-semibold tracking-[-0.68px] text-[#f1e6db] ipad:text-[54px] ipad:tracking-[-1.08px]">
-                  Reserve seu almoço <br />
-                  <span className="text-[#ff7038]">Almoço em segundos</span>
+                  Reserve seu <br />
+                  <span className="text-[#ff7038]">almoço em segundos</span>
                 </h1>
               </Reveal>
 
               <Reveal>
                 <p className="w-[326px] font-geist text-[16px] leading-[1.5] font-medium tracking-[-0.32px] text-[#b8b8b8] ipad:w-[507px] ipad:text-[18px] ipad:tracking-[-0.36px]">
-                  Agende seu almoço, acompahe o cardápio da semana e entre no restaurante sem enfrentar fila.
+                  Agende seu almoço pelo celular, acompanhe o cardápio da semana e entre no restaurante sem enfrentar fila.
                   
                 </p>
               </Reveal>
@@ -191,17 +191,17 @@ export const Section25Hero = () => (
               <Reveal className="mt-5 flex items-center gap-[18px] ipad:mt-[38px]">
                 <a
                   href="#start"
-                  className="flex w-[137px] cursor-pointer items-center justify-center rounded-[4px] bg-[#ff7038] px-6 py-4 font-geist text-[18px] leading-normal font-medium tracking-[-0.36px] whitespace-nowrap text-[#121212] transition-colors duration-300 ease-out [@media(hover:hover)]:hover:bg-[#d95a2b]"
+                  className="flex w-[170px] cursor-pointer items-center justify-center rounded-[4px] bg-[#ff7038] px-6 py-4 font-geist text-[18px] leading-normal font-medium tracking-[-0.36px] whitespace-nowrap text-[#121212] transition-colors duration-300 ease-out [@media(hover:hover)]:hover:bg-[#d95a2b]"
                 >
-                  Start Building
+                  Reservar agora
                 </a>
 
                 <a
-                  href="#network"
+                  href="#cardápio"
                   className="group flex cursor-pointer items-center justify-center gap-px rounded-[10px] py-[13px]"
                 >
                   <span className="font-geist text-[15px] leading-[1.5] font-medium tracking-[-0.3px] whitespace-nowrap text-[#838076]">
-                    View Node Network
+                    Ver cardápio
                   </span>
                   <span className="relative block size-[22px] overflow-hidden transition-transform duration-300 ease-out group-hover:translate-x-[3px]">
                     <span className="absolute inset-[28.66%_35.7%_23.78%_35.72%] block">
@@ -221,7 +221,7 @@ export const Section25Hero = () => (
           <section className="relative mt-6 border-t desktop-sm:border-y border-[rgba(241,230,219,0.12)] p-5 ipad:mt-[50px] ipad:px-[30px] ipad:py-[50px] desktop-sm:mt-[51.5px]">
             <Reveal>
               <p className="font-dm-mono text-[14px] leading-[1.5] font-medium tracking-[0.14px] text-[#cfc7b5] uppercase">
-                Trusted By Teams
+                Feito para alunos do IFPI
               </p>
             </Reveal>
 

@@ -19,30 +19,29 @@ type Metric = {
 
 const METRICS: Metric[] = [
   {
-    id: "supervisees",
+    id: "agendamentos",
     icon: asset("icon-bell.svg"),
-    label: "Active supervisees ",
-    value: "05",
+    label: "Agendamentos abertos",
+    value: "Hoje",
   },
   {
-    id: "sessions",
+    id: "proximo-almoco",
     icon: asset("icon-calendar.svg"),
-    label: "Upcoming sessions",
-    value: "2 Today",
+    label: "Próximo almoço",
+    value: "12h00",
   },
   {
-    id: "earnings",
+    id: "cardapio",
     icon: asset("icon-notes-a.svg"),
-    label: "Weekly Earnings",
-    value: "$1200",
+    label: "Cardápio da semana",
+    value: "Seg a sex",
     highlight: true,
   },
   {
-    id: "hours",
+    id: "faltas",
     icon: asset("icon-clock.svg"),
-    label: "Weekly supervision hours.",
-    value: "20% vs last month",
-    trend: true,
+    label: "Faltas no mês",
+    value: "0 de 3",
   },
 ];
 
