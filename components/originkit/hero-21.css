@@ -1,0 +1,12 @@
+/* hero-21 — aindesk intelligence network hero (from diip3sh/sections section-25) */
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600;700&family=Monda:wght@400;500;600;700&display=swap");
+
+@theme {
+  --font-monda: Monda, Inter, ui-sans-serif, sans-serif;
+  --font-geist: "Geist", Inter, ui-sans-serif, sans-serif;
+  --font-geist-mono: "Geist Mono", ui-monospace, monospace;
+  --font-dm-mono: "DM Mono", ui-monospace, monospace;
+  --font-switzer: "Switzer", Inter, ui-sans-serif, sans-serif;
+  --font-tight: "Inter Tight", Inter, ui-sans-serif, sans-serif;
+}
